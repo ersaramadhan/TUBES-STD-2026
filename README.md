@@ -1,10 +1,11 @@
 # Sistem Navigasi Rute Kampus (ADT Graph)
 Mohammad Ersa Ramadhan (103012400013)
 Nazhmi Rio Rabbani (103012400275)
+Muhammad Rasya Hamdani (103012400025)
 
 Implementasi struktur data **Weighted Undirected Graph** berbasis **Multi Linked List** dalam bahasa C++ untuk mensimulasikan pemetaan gedung, penelusuran lokasi, serta pencarian rute tercepat di lingkungan kampus.
 
-**Pengembang:** Mohammad Ersa Ramadhan — S1 Informatika, Telkom University
+**Pengembang:** Mohammad Ersa Ramadhan, Nazhmi Rio Rabbani, Muhammad Rasya Hamdani — S1 Informatika, Telkom University
 
 ---
 
